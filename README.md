@@ -1,10 +1,10 @@
 # Pine Valley Church — Apps & Website
 
-iOS (Swift) and Android (Kotlin) apps for Pine Valley Church, exported from the Rork project, plus the redesigned website.
+iOS (Swift) and Android (Kotlin) apps exported from the Rork project, plus the pinevalleychurch.com website.
 
 - `ios/` — SwiftUI app (open `PineValleyChurchApp.xcodeproj`)
 - `android/` — Jetpack Compose app (open the `android/` folder in Android Studio / build with `./gradlew`)
-- `website/` — Vite + React site (`cd website && npm install && npm run dev`, serves on port 5180)
+- `web/` — pinevalleychurch.com website (Vite + React + TypeScript; `cd web && npm install && npm run dev`, serves on port 5180). See `web/README.md`.
 
 ## Configuration
 No secrets are committed. Both apps read public/project env vars through a
